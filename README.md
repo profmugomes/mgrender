@@ -23,7 +23,7 @@ O MGRender permite configurar arquivos e dados globais no `main` e criar um `Con
 ## Instalação
 
 ```bash
-go get github.com/profmugomes/mgrender/v2
+go get github.com/profmugomes/mgrender/v3
 ```
 
 ## Compatibilidade
