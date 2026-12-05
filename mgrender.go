@@ -1,6 +1,8 @@
 // Copyright (C) 2026 Murilo Gomes <profmugomes.com.br>
 // SPDX-License-Identifier: MIT
 
+// Site: https://www.profmugomes.com.br
+
 package mgrender
 
 import (
